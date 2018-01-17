@@ -15,7 +15,7 @@ In Sublime, open the folder where you have cloned this repo (You can do this fro
 ![](https://imgur.com/Do3VsoO.png)
 
 ### STEP 5
-In `sftp-config.json` do the following:
+In `sftp-config.json` make the following changes:
 * Make sure you have `"type": "sftp"`
 * Change `"upload_on_save"` to `true`. This makes it so that code changes on your local machine are automatically uploaded to the remote machine when you hit Save.
 * Change `"host"` to the maple server address
