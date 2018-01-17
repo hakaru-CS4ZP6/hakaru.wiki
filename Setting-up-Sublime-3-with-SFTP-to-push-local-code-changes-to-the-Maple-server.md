@@ -28,7 +28,10 @@ In Sublime again, right-click the `hakaru` folder and click `SFTP/FTP > Sync Loc
 
 ![](https://imgur.com/xSe17xJ.png)
 
+Check the `hakaru` folder you made on the maple server earlier and check that everything from your locally cloned hakaru folder has been copied over.
+
 # NOTES TO KEEP IN MIND GOING FORWARD
 * Don't add sftp-config.json to your commits! If you find yourself having to re-clone the repo a lot it might be a good idea to create a backup.
 * Be sure to install hakaru on the server! (`stack install`)
 * Run git commands locally
+* When switching branches, it is a good idea to re-do **STEP 6** (`SFTP/FTP > Sync Local -> Remote...`). 
