@@ -1,4 +1,4 @@
-_**This is going to be absolutely necessary if you would rather use Sublime (or any GUI text editor) than command line editors when writing tests.**_
+_**This is absolutely necessary if you would rather not be restricted to command-line editors when writing tests.**_
 
 ### STEP 1
 [Set up your ssh keys so you can ssh into the maple server without entering your password](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
