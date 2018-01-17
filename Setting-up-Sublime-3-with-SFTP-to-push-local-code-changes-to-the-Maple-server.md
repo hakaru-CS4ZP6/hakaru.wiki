@@ -4,11 +4,28 @@ _**This is going to be absolutely necessary if you would rather use Sublime (or 
 [Set up your ssh keys so you can ssh into the maple server without entering your password](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
 ### STEP 2
-[Install SFTP in Sublime](https://wbond.net/sublime_packages/sftp/installation)
+On the maple server, create an empty folder called hakaru. Keep note of the path, we will use it in **STEP 5**
 
 ### STEP 3
-In Sublime, open the folder where you have cloned this repo (You can do this from `File > Open Folder...`). Right-click hakaru's root folder pick `SFTP/FTP > Map to Remote...`. This generates an sftp-config.json file in the project root.
-
-![](https://imgur.com/Do3VsoO)
+[Install SFTP in Sublime](https://wbond.net/sublime_packages/sftp/installation)
 
 ### STEP 4
+In Sublime, open the folder where you have cloned this repo (You can do this from `File > Open Folder...`). Right-click hakaru's root folder pick `SFTP/FTP > Map to Remote...`. This generates an `sftp-config.json` file in the project root.
+
+![](https://imgur.com/Do3VsoO.png)
+
+### STEP 5
+In `sftp-config.json` do the following:
+* Make sure you have `"type": "sftp"`
+* Change `"upload_on_save"` to `true`
+* Change `"host"` to the maple server address
+* Change `"user"` to your MacID
+* Change `"remote_path"` to the path of the folder you created in **STEP 2**
+
+### STEP 6
+In Sublime again, right-click the `hakaru` folder and click `SFTP/FTP > Sync Local -> Remote...`
+
+![](https://imgur.com/xSe17xJ.png)
+
+# NOTES
+* Don't add sftp-config.json to your commits!
