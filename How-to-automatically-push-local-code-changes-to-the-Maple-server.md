@@ -4,7 +4,7 @@ _**This is absolutely necessary if you would rather not be restricted to command
 [Set up your ssh keys so you can ssh into the maple server without entering your password](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
 ### STEP 2
-On the maple server, create an empty folder called `hakaru`. Keep note of the path, we will use it in **STEP 5**
+On the maple server, create an empty folder called `hakaru`. Keep note of the path, we will use it later on in **STEP 5**
 
 ### STEP 3
 [Install SFTP in Sublime](https://wbond.net/sublime_packages/sftp/installation)
