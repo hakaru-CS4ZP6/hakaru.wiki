@@ -29,4 +29,8 @@ Remember that the values of the random variable are guided by the height of the 
 
 ### Building New Distributions
 
+## Continuous
+
 The goal of our project is to build *new* distributions. Our focus is on univariate distributions, which are distributions that have only 1 random variable. Furthermore, these can be classified into continuous or discrete. A very comprehensive summary of most relevant distributions can be found here: http://www.math.wm.edu/~leemis/chart/UDR/UDR.html.
+
+The chart shows a large map of all the different distributions. An arrow from distribution `A` to distribution `B` shows the transformation that must be applied to `A` to result in `B`. So, the plan of attack for creating new distributions is to build upon the primitive ones that already exist in the language (normal, categorical, etc.). New distributions are created by  
