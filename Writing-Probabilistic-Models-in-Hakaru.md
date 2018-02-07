@@ -35,7 +35,7 @@ The chart shows a large map of all the different distributions. An arrow from di
 
 ### Continuous
 
-Let us walk through the process of writing a new continuous distribution. We will consult the chart to guide our design. We know that we have the use of the normal distribution at our disposal. By hovering over the normal distribution in the chart, we can see highlighted all the distributions that are related to it ...
+Let us walk through the process of writing a new continuous distribution. These are used to model variables that could take on any value in a given range, like height, or temperature. We will consult the chart to guide our design. We know that we have the use of the normal distribution at our disposal. By hovering over the normal distribution in the chart, we can see highlighted all the distributions that are related to it ...
 
 ![](https://imgur.com/KOm7PHC.png)
 
@@ -73,3 +73,5 @@ def Chi_Square(n nat):
 
 Chi_Square(3)
 ```
+### Discrete
+Let us now go through a simple example of creating a new discrete probability distribution. These are used to model variables that can only take certain values. For example, the outcome of rolling a die can be modelled using a discrete probability distribution, because the outcome of an experiment could only be an element of the set `[1, 2, 3, 4, 5 ,6]`. 
