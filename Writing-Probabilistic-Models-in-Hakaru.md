@@ -86,4 +86,18 @@ When `categorical` is sampled, it returns the index of the element in p that was
 ```
 def bernoulli(p prob):
 ```
-According to the description of the bernoulli distribution from Wikipedia, the bernoulli distribution is "the probability distribution of a random variable which takes the value 1 with probability p and the value 0 with probability q=1-p".
+According to the description of the bernoulli distribution from Wikipedia, the bernoulli distribution is "the probability distribution of a random variable which takes the value 1 with probability p and the value 0 with probability q=1-p". So, we know there must be 2 categories, one with probability `p` and one with probability `q`:
+```
+a = [1 - p, p]
+bern <~ categorical(a)
+return bern
+``` 
+The previous code will not compile! `categorical` expects an array of `prob`. Because `prob` is the data type for positive real numbers, the compiler is worried that the value `1-p` might end up being negative. To handle this potential flaw, we can coerce the `real` type to `prob`. The following code will run just fine:
+```
+def bernoulli(p prob):
+	a = [real2prob(1 - p), p]
+	bern <~ categorical(a)
+	return bern
+
+bernoulli(0.5)
+```
