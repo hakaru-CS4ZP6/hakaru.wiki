@@ -50,9 +50,10 @@ plate _ of n: normal(0, 1)
 Then, we can sample to create an array of samples:
 ```
 p <~ plate _ of n: normal(0, 1)
+# p might look like [+0.40162594617558117, -0.3851293597571288, +0.7421523433097424]
 ```
 The return value is meant to be the sum of the squares of each sample. This can be done using the keyword `summate`, which is just a loop that adds values together. 
 ```
-q = summate i from 0 to size(p): p[i]**2
+q = summate i from 0 to size(p): p[i]^2
 return q
 ```
