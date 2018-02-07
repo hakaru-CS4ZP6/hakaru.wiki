@@ -41,9 +41,9 @@ Let us walk through the process of writing a new continuous distribution. We wil
 
 Let us try to implement the Chi-Square distribution. The chart shows that the function takes in a parameter, `n`, which is supposed to be a positive integer. We can begin with a function signature, which follows Python-style declarations: 
 ```
-def Chi-Square(n nat):
+def Chi_Square(n nat):
 ```
-The transformation arrow from normal to chi-square indicates that the chi-square distribution is equivalent to the sum of the squares of `n` independently, identically distributed normal distributions. We can use the keyword `plate`, which lets us create an array of distributions:
+The transformation arrow from normal to chi-square indicates that the chi-square distribution is equivalent to the sum of the squares of `n` independently, identically distributed (i.i.d.) normal distributions. We can use the keyword `plate`, which lets us create an array of distributions:
 ```
 plate _ of n: normal(0, 1)
 ```
@@ -57,3 +57,11 @@ The return value is meant to be the sum of the squares of each sample. This can 
 q = summate i from 0 to size(p): p[i]^2
 return q
 ```
+The whole function would look like:
+```
+def Chi_Square(n nat):
+    p <~ plate _ of n: normal(0, 1)
+    q = summate i from 0 to size(p): p[i]^2
+    return q
+```
+
