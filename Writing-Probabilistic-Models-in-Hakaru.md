@@ -74,9 +74,14 @@ def Chi_Square(n nat):
 Chi_Square(3)
 ```
 ### Discrete
+
 Let us now go through a simple example of creating a new discrete probability distribution. These are used to model variables that can only take certain values. For example, the outcome of rolling a die can be modelled using a discrete probability distribution, because the outcome of an experiment could only be an element of the set `{1, 2, 3, 4, 5 ,6}`. 
 
-Let us try to implement the Bernoulli distribution (https://en.wikipedia.org/wiki/Bernoulli_distribution). After consulting the chart, we notice that the only arrows pointing into bernoulli come from the binomial distribution. We do not have this distribution already available to us, so we will have to create our own implementation! Luckily, Hakaru already provides a means for implementing discrete distributions. `categorical`, which is a native distribution, accepts an array of probabilities. So, to model the outcome of rolling a die, we could create 6 categories with equal probability:
+Let us try to implement the Bernoulli distribution (https://en.wikipedia.org/wiki/Bernoulli_distribution). After consulting the chart, we notice that the only arrows pointing into bernoulli come from the binomial distribution:
+
+![](https://imgur.com/UfIKiVi.png)
+
+We do not have this distribution already available to us, so we will have to create our own implementation! Luckily, Hakaru already provides a means for implementing discrete distributions. `categorical`, which is a native distribution, accepts an array of probabilities. So, to model the outcome of rolling a die, we could create 6 categories with equal probability:
 ```
 p = [1/6, 1/6, 1/6, 1/6, 1/6, 1/6]
 roll <~ categorical(p)
