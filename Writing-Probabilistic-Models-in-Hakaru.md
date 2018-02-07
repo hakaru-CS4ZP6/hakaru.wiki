@@ -39,3 +39,7 @@ Let us walk through the process of writing a new continuous distribution. We wil
 
 ![](https://imgur.com/KOm7PHC.png)
 
+Let us try to implement the Chi-Square distribution. The chart shows that the function takes in a parameter, `n`, which is supposed to be a positive integer. We can begin with a function signature, which follows Python-style declarations: 
+```
+def Chi-Square(n nat):
+```
