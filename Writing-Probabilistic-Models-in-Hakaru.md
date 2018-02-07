@@ -64,4 +64,12 @@ def Chi_Square(n nat):
     q = summate i from 0 to size(p): p[i]^2
     return q
 ```
+This hakaru program will not compile yet! The function declaration is not enough. The program must represent an instance of an actual distribution. To generate samples, simply make a call to the function at the end of the script:
+```
+def Chi_Square(n nat):
+    p <~ plate _ of n: normal(0, 1)
+    q = summate i from 0 to size(p): p[i]^2
+    return q
 
+Chi_Square(3)
+```
