@@ -86,4 +86,4 @@ When `categorical` is sampled, it returns the index of the element in p that was
 ```
 def bernoulli(p prob):
 ```
-According to the description of the bernoulli distribution from Wikipedia, the bernoulli distribution is the probability distribution of a random variable which takes the value 1 with probability {\displaystyle p} p and the value 0 with probability {\displaystyle q=1-p} q=1-p
+According to the description of the bernoulli distribution from Wikipedia, the bernoulli distribution is "the probability distribution of a random variable which takes the value 1 with probability p and the value 0 with probability q=1-p".
