@@ -6,4 +6,4 @@ In its current state, the Hakaru language offers a small set of simple, primitiv
 
 Let us begin the tutorial by examining one of the most commonly occurring distributions, the normal distribution. This distribution is native to Hakaru, meaning that it is built in to the language. To get a feel for a new distribution, I recommend navigating to its Wikipedia page. This will show an explicit form of the p.d.f., as well as plots, information about the parameters, and ways that it relates to other distributions. The normal distributions looks like...
 
-![](https://en.wikipedia.org/wiki/Normal_distribution#/media/File:Normal_Distribution_PDF.svg) 
+![](https://imgur.com/8oXlW1l) 
