@@ -81,7 +81,7 @@ Let us try to implement the Bernoulli distribution (https://en.wikipedia.org/wik
 
 ![](https://imgur.com/UfIKiVi.png)
 
-We do not have this distribution already available to us, so we will have to create our own implementation! Luckily, Hakaru already provides a means for implementing discrete distributions. `categorical`, which is a native distribution, accepts an array of probabilities. So, to model the outcome of rolling a die, we could create 6 categories with equal probability:
+We do not have this distribution already available to us, so we will have to create our own implementation! Luckily, Hakaru already provides a means for implementing discrete distributions. `categorical`, which is a native distribution, accepts an array of probabilities. For example, to model the outcome of rolling a die, we could create 6 categories with equal probability:
 ```
 p = [1/6, 1/6, 1/6, 1/6, 1/6, 1/6]
 roll <~ categorical(p)
