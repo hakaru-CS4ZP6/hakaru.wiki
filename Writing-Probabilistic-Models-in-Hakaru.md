@@ -25,4 +25,4 @@ Save this as `normal.hk`. Now, from the command line, run `hakaru normal.hk`. Yo
 
 ![](https://imgur.com/CRRMpzs.png)
 
-Remember that the values of the random variable are guided by the height of the distribution. The parameters that I have chosen match the red curve in the plots shown above. This means that when the samples are generated, we can expect most samples to be between -2 and +2. The probability density function indicates that the likelihood of generating a sample outside this range is very low. 
+Remember that the values of the random variable are guided by the height of the distribution. The parameters that I have chosen match the red curve in the plots shown above. This means that when the samples are generated, we can expect most samples to be between -2 and +2. The p.d.f. indicates that the likelihood of generating a sample outside this range is very low. 
