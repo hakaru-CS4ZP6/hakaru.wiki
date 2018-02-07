@@ -4,7 +4,7 @@ Hakaru is a probabilistic programming language. It is designed so that probabili
 
 In its current state, the Hakaru language offers a small set of simple, primitive distributions. The main goal of our project is to expand this library of distributions so that more complex models can be created. Furthermore, because many distributions are closely related to one another, we must investigate transformations between different distributions. This will serve as the main way for testing our distributions, because if our implementations are correct, then we should be able to show that two different Hakaru programs are computationally equivalent. (There will be more on transformations later on).
 
-### Generating Samples 
+## Generating Samples 
 
 Let us begin the tutorial by examining one of the most commonly occurring distributions, the normal distribution. This distribution is native to Hakaru, meaning that it is built in to the language. To get a feel for a new distribution, I recommend navigating to its Wikipedia page. This will show an explicit form of the p.d.f., as well as plots, information about the parameters, and ways that it relates to other distributions. The normal distributions looks like ...
 
@@ -27,9 +27,9 @@ Save this as `normal.hk`. Now, from the command line, run `hakaru normal.hk`. Yo
 
 Remember that the values of the random variable are guided by the height of the distribution. The parameters that I have chosen match the red curve in the plots shown above. This means that when the samples are generated, we can expect most samples to be between -2 and +2. The p.d.f. indicates that the likelihood of generating a sample outside this range is very low. 
 
-### Building New Distributions
+## Building New Distributions
 
-## Continuous
+### Continuous
 
 The goal of our project is to build *new* distributions. Our focus is on univariate distributions, which are distributions that have only 1 random variable. Furthermore, these can be classified into continuous or discrete. A very comprehensive summary of most relevant distributions can be found here: http://www.math.wm.edu/~leemis/chart/UDR/UDR.html.
 
