@@ -1,4 +1,4 @@
-In this tutorial, I will give a brief overview of the necessary background information for creating your own probability models in Hakaru. 
+In this tutorial, I will give a brief overview of the necessary background information for creating your own probability models in Hakaru. A full language guide can be found at https://hakaru-dev.github.io/.
 
 Hakaru is a probabilistic programming language. It is designed so that probabilistic models can be easily expressed programmatically. But what exactly does that mean? A probabilistic model uses a probability distribution with a random variable to describe the possible outcomes of an event or an experiment. Each distribution is defined by a mathematical function, which assigns probabilities to the outcomes. In the case of a continuous random variable, this is known as the probability density function (p.d.f.). In the case of a discrete random variable, this function is called the probability mass function (p.m.f.). 
 
@@ -43,4 +43,16 @@ Let us try to implement the Chi-Square distribution. The chart shows that the fu
 ```
 def Chi-Square(n nat):
 ```
-The transformation arrow from normal to chi-square indicates that the chi-square distribution is equivalent to the sum of the squares of `n` independently, identically distributed normal distributions. 
+The transformation arrow from normal to chi-square indicates that the chi-square distribution is equivalent to the sum of the squares of `n` independently, identically distributed normal distributions. We can use the keyword `plate`, which lets us create an array of distributions:
+```
+plate _ of n: normal(0, 1)
+```
+Then, we can sample to create an array of samples:
+```
+p <~ plate _ of n: normal(0, 1)
+```
+The return value is meant to be the sum of the squares of each sample. This can be done using the keyword `summate`, which is just a loop that adds values together. 
+```
+q = summate i from 0 to size(p): p[i]**2
+return q
+```
