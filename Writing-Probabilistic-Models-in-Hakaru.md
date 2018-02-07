@@ -39,7 +39,7 @@ Let us walk through the process of writing a new continuous distribution. These 
 
 ![](https://imgur.com/KOm7PHC.png)
 
-Let us try to implement the Chi-Square distribution. The chart shows that the function takes in a parameter, `n`, which is supposed to be a positive integer. We can begin with a function signature, which follows Python-style declarations: 
+Let us try to implement the Chi-Square distribution (https://en.wikipedia.org/wiki/Chi-squared_distribution). The chart shows that the function takes in a parameter, `n`, which is supposed to be a positive integer. We can begin with a function signature, which follows Python-style declarations: 
 ```
 def Chi_Square(n nat):
 ```
@@ -74,4 +74,6 @@ def Chi_Square(n nat):
 Chi_Square(3)
 ```
 ### Discrete
-Let us now go through a simple example of creating a new discrete probability distribution. These are used to model variables that can only take certain values. For example, the outcome of rolling a die can be modelled using a discrete probability distribution, because the outcome of an experiment could only be an element of the set `[1, 2, 3, 4, 5 ,6]`. 
+Let us now go through a simple example of creating a new discrete probability distribution. These are used to model variables that can only take certain values. For example, the outcome of rolling a die can be modelled using a discrete probability distribution, because the outcome of an experiment could only be an element of the set `{1, 2, 3, 4, 5 ,6}`. 
+
+Let us try to implement the Bernoulli distribution (https://en.wikipedia.org/wiki/Bernoulli_distribution). 
