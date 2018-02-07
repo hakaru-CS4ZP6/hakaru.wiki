@@ -37,5 +37,5 @@ The chart shows a large map of all the different distributions. An arrow from di
 
 Let us walk through the process of writing a new continuous distribution. We will consult the chart to guide our design. We know that we have the use of the normal distribution at our disposal. By hovering over the normal distribution in the chart, we can see highlighted all the distributions that are related to it ...
 
-~[](https://imgur.com/KOm7PHC.png)
+[](https://imgur.com/KOm7PHC.png)
 
