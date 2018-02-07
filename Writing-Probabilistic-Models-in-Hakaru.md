@@ -43,3 +43,4 @@ Let us try to implement the Chi-Square distribution. The chart shows that the fu
 ```
 def Chi-Square(n nat):
 ```
+The transformation arrow from normal to chi-square indicates that the chi-square distribution is equivalent to the sum of the squares of `n` independently, identically distributed normal distributions. 
