@@ -78,6 +78,12 @@ Let us now go through a simple example of creating a new discrete probability di
 
 Let us try to implement the Bernoulli distribution (https://en.wikipedia.org/wiki/Bernoulli_distribution). After consulting the chart, we notice that the only arrows pointing into bernoulli come from the binomial distribution. We do not have this distribution already available to us, so we will have to create our own implementation! Luckily, Hakaru already provides a means for implementing discrete distributions. `categorical`, which is a native distribution, accepts an array of probabilities. So, to model the outcome of rolling a die, we could create 6 categories with equal probability:
 ```
-prob = [1/6, 1/6, 1/6, 1/6, 1/6, 1/6]
-die <~ categorical(p)
+p = [1/6, 1/6, 1/6, 1/6, 1/6, 1/6]
+roll <~ categorical(p)
+return roll
 ```
+When `categorical` is sampled, it returns the index of the element in p that was selected. We can use all of the information above to implement bernoulli. Bernoulli takes in one parameter, `p`, which is meant to be a real number between 0 and 1. In Hakaru, the data type for positive real numbers is called `prob`.
+```
+def bernoulli(p prob):
+```
+According to the description of the bernoulli distribution from Wikipedia, the bernoulli distribution is the probability distribution of a random variable which takes the value 1 with probability {\displaystyle p} p and the value 0 with probability {\displaystyle q=1-p} q=1-p
