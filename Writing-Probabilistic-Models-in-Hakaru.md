@@ -6,7 +6,7 @@ In its current state, the Hakaru language offers a small set of simple, primitiv
 
 ### Generating Samples 
 
-Let us begin the tutorial by examining one of the most commonly occurring distributions, the normal distribution. This distribution is native to Hakaru, meaning that it is built in to the language. To get a feel for a new distribution, I recommend navigating to its Wikipedia page. This will show an explicit form of the p.d.f., as well as plots, information about the parameters, and ways that it relates to other distributions. The normal distributions looks like...
+Let us begin the tutorial by examining one of the most commonly occurring distributions, the normal distribution. This distribution is native to Hakaru, meaning that it is built in to the language. To get a feel for a new distribution, I recommend navigating to its Wikipedia page. This will show an explicit form of the p.d.f., as well as plots, information about the parameters, and ways that it relates to other distributions. The normal distributions looks like ...
 
 ![](https://i.imgur.com/8oXlW1l.png) 
 
@@ -14,9 +14,13 @@ Remember that the distribution describes the likelihood of the outcomes of an ex
 
 Every Hakaru program is interpreted as a probabilistic model. When you run your program with the command `hakaru program.hk`, Hakaru will generate an infinite stream of samples from the distribution that your program describes and will then print them to the terminal. Each sample can be thought of as the outcome of one experiment or one trial. 
 
-In Hakaru, we sample distributions by using the following notation: `x <~ normal(0, 1)`. This means that the variable `x` is pulled from a normal distribution with a mean of 0 and a standard deviation of 1. It is important to understand that the value of x will be different every time the distribution is sampled! Once the distribution is sampled, we can output the value simply with `return x`. At this point, our simple program looks like:
+In Hakaru, we sample distributions by using the following notation: `x <~ normal(0, 1)`. This means that the variable, x, is pulled from a normal distribution with a mean of 0 and a standard deviation of 1. It is important to understand that the value of x will be different every time the distribution is sampled! Once the distribution is sampled, we can output the value simply with `return x`. At this point, our simple program looks like:
 
 ```
 x <~ normal(0, 1)
 return x
 ```
+
+Save this as `normal.hk`. Now, from the command line, run `hakaru normal.hk`. You should see a stream of samples generated that looks like ...
+
+![](https://imgur.com/CRRMpzs.png)
