@@ -10,6 +10,8 @@ Let us begin the tutorial by examining one of the most commonly occurring distri
 
 ![](https://i.imgur.com/8oXlW1l.png) 
 
-Remember that the distribution describes the likelihood of the outcomes of an experiment. In the graph, the x-axis shows the values that the random variable can take. These are the outcomes. The y-axis shows the probability. The parameters can be used to shape the distribution. In this case, the parameters `mu` and `sigma` describe the mean and variance of the population. Let us see what this looks like in a Hakaru program...
+Remember that the distribution describes the likelihood of the outcomes of an experiment. In the graph, the x-axis shows the values that the random variable can take. These are the outcomes. The y-axis shows the probability. The parameters can be used to shape the distribution. In this case, the parameters `mu` and `sigma` describe the mean and variance of the population, respectively. Let us see what this looks like in a Hakaru program...
 
-Every Hakaru program is interpreted as a probabilistic model
+Every Hakaru program is interpreted as a probabilistic model. When you run your program with the command `hakaru program.hk`, Hakaru will generate an infinite stream of samples from the distribution that your program describes and print them to the terminal. Each sample can be thought of as the outcome of one experiment or one trial. 
+
+In Hakaru, we sample distributions by using the following notation: `x <~ normal(0, 1)`. This means that the variable `x` is pulled from a normal distribution with a mean of 0 and a standard deviation of 1. It is important to understand that the value of x will be different every time the distribution is sampled! Once the distribution is sampled, we can output the value simply with `return x`. 
