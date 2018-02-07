@@ -16,6 +16,7 @@ Every Hakaru program is interpreted as a probabilistic model. When you run your 
 
 In Hakaru, we sample distributions by using the following notation: `x <~ normal(0, 1)`. This means that the variable `x` is pulled from a normal distribution with a mean of 0 and a standard deviation of 1. It is important to understand that the value of x will be different every time the distribution is sampled! Once the distribution is sampled, we can output the value simply with `return x`. At this point, our simple program looks like:
 
-`x <~ normal(0, 1)
-
-return x`
+```
+x <~ normal(0, 1)
+return x
+```
