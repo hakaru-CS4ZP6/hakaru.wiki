@@ -1,5 +1,7 @@
 You must have hakaru installed before you run these steps!
 
+0. Make sure you have the hakaru-dev:master fork cloned on the server.
+
 1. In your `~/.bashrc` add the following line: 
 ```
 export LOCAL_MAPLE="`which maple`"
