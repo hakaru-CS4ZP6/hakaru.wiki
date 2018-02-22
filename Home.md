@@ -6,7 +6,7 @@ Welcome to the hakaru wiki!
 
 [Writing test cases](https://github.com/hakaru-CS4ZP6/hakaru/wiki/Writing-test-cases)
 
-
+[Writing distribution relationship proofs in `maple`: an example](https://github.com/hakaru-CS4ZP6/hakaru/wiki/Writing-distribution-relationship-proofs-in-%60maple%60:-an-example)
 
 # Setting up your workflow
 
