@@ -1,4 +1,4 @@
-* In Hakaru `∞` is used to denote infinity.
+* In Hakaru, `∞` is used to denote infinity.
 * The places that you might encounter infinity is either in the transformations or the PDF/PMFs.
 
 ### Infinity used for sampling
