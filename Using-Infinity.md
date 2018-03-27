@@ -1,5 +1,5 @@
 * In Hakaru, `∞` is used to denote infinity.
-* The places that you might encounter infinity is either in the transformations or the PDF/PMFs.
+* The places that you might encounter infinity are either in the transformations or the PDF/PMFs.
 
 ### Infinity used for sampling
 For sampling we might need to evaluate expressions that involve infinity. Hakaru cannot convert infinity to natural or integer types and it can only be used as prob or real. Because of this expressions that involve infinite sequences like infinite sums, infinite products and infinite arrays cannot be evaluated and attempting to do so will produce an error.
